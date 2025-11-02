@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #70e980; /* Light green background */
+            margin: 0;
+            padding: 0;
+            color: #333; /* Darker text for better readability */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center items horizontally */
+        }
+
+        .header {
+            margin: 20px 0; /* Space around the header */
+            text-align: center; /* Center the text */
+        }
+
+        .header h1 {
+            font-size: 2.5em; /* Larger font size */
+            font-weight: bold; /* Bold text */
+            color: #2e0463; /* Dark green color */
+        }
+
+        .header-image {
+            width: 100%; /* Make the image responsive */
+            height: auto; /* Maintain aspect ratio */
+        }
+
+        .container {
+            background-color: rgba(128, 84, 241, 0.8); /* Light background for the form */
+            padding: 20px;
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+            width: 400px; /* Fixed width for the form */
+            margin-top: 20px; /* Space above the container */
+        }
+
+        .big-input {
+            width: 100%; /* Full width for input fields */
+            padding: 10px; /* Spacing inside the input */
+            margin: 10px 0; /* Space between inputs */
+            border: 1px solid #ccc; /* Border for inputs */
+            border-radius: 5px; /* Rounded corners for inputs */
+        }
+
+        .big-button {
+            background-color: #4CAF50; /* Button color */
+            color: white; /* White text */
+            padding: 10px;
+            border: none; /* No border */
+            border-radius: 5px; /* Rounded corners */
+            cursor: pointer; /* Pointer cursor on hover */
+            font-size: 1.2em; /* Larger button text */
+        }
+
+        .big-button:hover {
+            background-color: #45a049; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>FITNESS TRACKER USING ML</h1>
+    </div>
+    <img src="https://private-user-images.githubusercontent.com/28294942/378788143-27d2b2dc-988d-4398-94a1-94505e17d40b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjk1OTQ0NTgsIm5iZiI6MTcyOTU5NDE1OCwicGF0aCI6Ii8yODI5NDk0Mi8zNzg3ODgxNDMtMjdkMmIyZGMtOTg4ZC00Mzk4LTk0YTEtOTQ1MDVlMTdkNDBiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDIyVDEwNDkxOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNjYzI1MTA1MmFlYmU5MDgxMDY0ZWE0MWQxNzliOTg5MWM3MGJmNGEzNDA0NDk2NTBlZWMzODk5ODQ1NGRlOWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.iQK-EFM3nk_BCxPQk-iTtkIRtZbQJEOauhrsjYVJkmA" alt="Fitness Tracker Image">
+    <div class="container">
+        <form method="POST">
+            <label for="steps">Enter Steps:</label>
+            <input type="number" id="steps" name="steps" required class="big-input">
+            <br>
+            <label for="active_minutes">Enter Active Minutes:</label>
+            <input type="number" id="active_minutes" name="active_minutes" required class="big-input">
+            <br>
+            <label for="distance_km">Enter Distance (km):</label>
+            <input type="number" step="0.01" id="distance_km" name="distance_km" required class="big-input">
+            <br>
+            <label for="workout_type">Select Workout Type:</label>
+            <select id="workout_type" name="workout_type" required class="big-input">
+                <option value="Walking">Walking</option>
+                <option value="Cycling">Cycling</option>
+                <option value="Yoga">Yoga</option>
+                <option value="Swimming">Swimming</option>
+                <option value="Gym Workout">Gym Workout</option>
+                <option value="Running">Running</option>
+                <option value="None">None</option>
+            </select>
+            <br>
+            <label for="heart_rate_avg">Enter Average Heart Rate:</label>
+            <input type="number" id="heart_rate_avg" name="heart_rate_avg" required class="big-input">
+            <br>
+            <button type="submit" class="big-button">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
